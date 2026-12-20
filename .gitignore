@@ -2,3 +2,6 @@
 brief.md
 node_modules/
 dist/
+.claude/
+dist-ssr/
+.DS_Store
